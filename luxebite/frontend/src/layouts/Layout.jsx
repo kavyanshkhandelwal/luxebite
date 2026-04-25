@@ -30,6 +30,23 @@ const Layout = ({ children, showHero = false }) => {
                 >
                   My Restaurant
                 </Link>
+                <Link 
+                  to="/test-checkout" 
+                  className="navbar-link"
+                  style={{ 
+                    display: 'flex', 
+                    alignItems: 'center', 
+                    gap: '4px',
+                    backgroundColor: '#D4AF37',
+                    color: 'black',
+                    padding: '8px 12px',
+                    borderRadius: '6px',
+                    textDecoration: 'none',
+                    fontWeight: 'bold'
+                  }}
+                >
+                  🛒 Cart
+                </Link>
                 <Button 
                   variant="outline" 
                   onClick={() => logout({ logoutParams: { returnTo: window.location.origin } })}
