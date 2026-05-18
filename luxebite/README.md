@@ -209,18 +209,4 @@ npm run lint         # Run ESLint
 - The application uses plain JavaScript for maximum compatibility and maintainability
 - The frontend features a custom Midnight Gourmet theme with premium aesthetics
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Test thoroughly
-5. Submit a pull request
-
-## 📄 License
-
-This project is licensed under the ISC License.
-
----
-
 **LuxeBite** - Premium Food Ordering Experience 🍽️✨
